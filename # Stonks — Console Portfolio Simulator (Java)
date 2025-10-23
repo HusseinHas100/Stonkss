@@ -1,0 +1,36 @@
+# Stonks — Console Portfolio Simulator (Java)
+
+A simple Java console app to practice data structures, file I/O, and clean coding.  
+You can list quotes, buy/sell shares, view your portfolio value, see a transaction  
+history, and export your portfolio to CSV.
+
+## Build & Run
+To compile and run the program, open your terminal or command prompt and run:
+```bash
+javac Stonks.java
+java Stonks
+## Commands
+
+Here are the main commands you can use:
+
+- `list` — show available tickers and prices  
+- `quote TICKER` — show current price for a stock  
+- `buy TICKER QTY` / `sell TICKER QTY` — trade shares  
+- `portfolio` — show holdings and total market value  
+- `history` — show all transactions  
+- `refresh` — simulate price movement  
+- `save FILE.csv` — export history and holdings to CSV  
+- `help`, `exit` — display help or quit  
+> list
+> buy AAPL 5
+> buy MSFT 2
+> portfolio
+> history
+> save my_portfolio.csv
+
+---
+
+💡 **After pasting:**  
+- scroll to the bottom of the page  
+- hit the green **“Commit changes”** button  
+and you’re all set — your repo will look pro-level instantly.
